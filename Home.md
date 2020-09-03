@@ -25,12 +25,12 @@ X position
     show mayuri at left
     show mayuri at right
 
-    # Show a character at a specific X position.
-    # In this example, the character is centered at 500px.
+    # Show a character standing at an exact spot.
+    # In this example, the character is centered at 0.75.
     show mayuri:
-        xcenter 500
+        xcenter 0.75
 
-    # Show a character at a general X position within the screen's bounds.
+    # Show a character standing in a general area within the screen's bounds.
     # In this example, the character will stand a little to the right.
     show mayuri:
         xalign 0.6
