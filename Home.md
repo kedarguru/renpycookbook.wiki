@@ -6,9 +6,57 @@ Images
 Backgrounds
 How To: Transition to another background
 
-Characters
-How To: Show & Hide
+Characters  
+How To: Show & Hide  
+
+    show mayuri 
+  
 How To: Position
+
+(X, Y, Z)
+
+X position
+
+    # Show a character aligned to bottom-center of screen.
+    show mayuri
+    show mayuri at default # use this instead if an image with the same tag is shown on-screen.
+
+    # Show a character aligned to bottom-left of screen & bottom-right of screen respectively.
+    show mayuri at left
+    show mayuri at right
+
+    # Show a character at a specific X position.
+    # In this example, the character is centered at 500px.
+    show mayuri:
+        xcenter 500
+
+    # Show a character at a general X position within the screen's bounds.
+    # In this example, the character will stand a little to the right.
+    show mayuri:
+        xalign 0.6
+
+To position the character along the X-axis, you can either use a default transform or a custom transform.
+
+The default transforms are left, 
+
+To position your character, you can use the basic method below - and if that doesn't work, you can use the advanced method.
+
+Basic: use the [default transforms](https://www.renpy.org/doc/html/transforms.html?highlight=truecenter#default-transforms).
+
+    +-----------------------------------------------------------+
+    |topleft, reset               top                   topright|
+    |                                                           |
+    |                                                           |
+    |                                                           |
+    |                                                           |
+    |                          truecenter                       |
+    |                                                           |
+    |                                                           |
+    |                                                           |
+    |                                                           |
+    |left                   center, default                right|
+    +-----------------------------------------------------------+
+  
 How To: Move (animated)
 How To: Resize
 How To: Zoom (animated)
