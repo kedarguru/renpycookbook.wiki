@@ -2,6 +2,19 @@ Ren'Py is a free visual novel engine which is easy and fun. A casual creator can
 
 This is a project to document the best ways to implement in Ren'Py some of the most common elements in Visual Novels.
 
+Scripting - Best Practices  
+Do not use a Python statement if there is a Ren'Py language equivalent.  
+You should move these statements outside of the main script, and organize them in a sensible way:
+* default
+* define
+* image
+* init python
+* screen
+* style
+* transform
+
+In the main script, all statements should within a `label` or `menu`.  
+
 Images
 Backgrounds
 How To: Transition to another background
@@ -37,9 +50,10 @@ X position
 
 Y position 
 
-To lower/raise a character, set the `yanchor` transform property to a value from 0.0 to 1.0, where 1.0 is the default and 0.0 is completely lowered off-screen.   
-For example: To lower a character 75% of the way, you would set `yanchor` to 0.25  
-    
+To lower/raise a character, set the `yanchor` transform property to a value from 0.0 to 1.0, where 1.0 is the default and 0.0 is completely lowered off-screen.  
+Example: To lower a character 75% of the way, you would set `yanchor` to 0.25  
+Note: If `yanchor` is greater than 1.0, the character will "hover" over the bottom. This is rare in Visual Novels but you can use it.
+
     # Lower a character halfway
     show mayuri:
         yanchor 0.5
