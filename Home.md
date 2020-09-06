@@ -39,7 +39,7 @@ X position
     show mayuri at right
 
     # Show a character standing at an exact spot.
-    # In this example, the character is centered at 0.75.
+    # In this example, the character is centered at 0.75 of the screen width.
     show mayuri:
         xcenter 0.75
 
@@ -85,7 +85,15 @@ Basic: use the [default transforms](https://www.renpy.org/doc/html/transforms.ht
     +-----------------------------------------------------------+
   
 How To: Move (animated)
-How To: Resize
+
+How To: Resize  
+You should use the `zoom` transform property as a size multiplier.  
+This is most often used to represent a character's distance to the viewer - bigger means closer, smaller means farther away.
+    
+    # Make the character
+    show mayuri:
+        zoom 2.0
+
 How To: Zoom (animated)
 How To: Animate
 How To: Lip flap
