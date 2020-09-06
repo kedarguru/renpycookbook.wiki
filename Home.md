@@ -35,6 +35,21 @@ X position
     show mayuri:
         xalign 0.6
 
+Y position 
+
+To lower a character, use the `yanchor` transform property.  
+Set `yanchor` to a value from 0.0 to 1.0, where 1.0 is the default and 0.0 is fully lowered off-screen.   
+For example: To lower a character 75% of the way, you would set `yanchor` to 0.25  
+Note: If `yanchor` is greater than 1.0, the character will hover over the bottom. Unless your character has a full body, you almost never want to do that.
+    
+    # Lower a character halfway
+    show mayuri:
+        yanchor 0.5
+
+    # Lower a character completely
+    show mayuri:
+        yanchor 0.0
+
 To position the character along the X-axis, you can either use a default transform or a custom transform.
 
 The default transforms are left, 
@@ -63,4 +78,6 @@ How To: Zoom (animated)
 How To: Animate
 How To: Lip flap
 
-Items
+# Screens
+How To: Change the Dialogue Box Style
+If you want to use a custom image for the dialogue box, place it at "gui/textbox.png".
