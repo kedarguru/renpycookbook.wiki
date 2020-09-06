@@ -37,10 +37,8 @@ X position
 
 Y position 
 
-To lower a character, use the `yanchor` transform property.  
-Set `yanchor` to a value from 0.0 to 1.0, where 1.0 is the default and 0.0 is fully lowered off-screen.   
+To lower/raise a character, set the `yanchor` transform property to a value from 0.0 to 1.0, where 1.0 is the default and 0.0 is completely lowered off-screen.   
 For example: To lower a character 75% of the way, you would set `yanchor` to 0.25  
-Note: If `yanchor` is greater than 1.0, the character will hover over the bottom. Unless your character has a full body, you almost never want to do that.
     
     # Lower a character halfway
     show mayuri:
